@@ -2,7 +2,7 @@
 
 👋 Hi! I'm an Embedded Systems and Full-Stack Development enthusiast.  
 🔧 Currently working on **embedded projects** and practical development.  
-🎓 Pursuing **3rd year of Engineering**.  
+🎓 Pursuing **Final year of Engineering**.  
 💼 Actively looking for **internships and remote opportunities**.  
 🚀 Passionate about building real-world solutions using hardware + software.
 
